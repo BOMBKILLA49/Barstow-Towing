@@ -28,8 +28,9 @@
   .wrap { max-width:960px; margin:0 auto; padding:0 16px; }
 
   .topbar { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 16px; max-width:960px; margin:0 auto; }
-  .brand { color:var(--text); text-decoration:none; font-weight:800; font-size:18px; letter-spacing:-.2px; }
+  .brand { display:inline-flex; align-items:center; gap:8px; color:var(--text); text-decoration:none; font-weight:800; font-size:18px; letter-spacing:-.2px; }
   .brand span { color:var(--orange); }
+  .brand img { width:22px; height:28px; }
   .topcall { color:var(--text); text-decoration:none; font-weight:700; white-space:nowrap; }
 
   .hero { position:relative; background:#000 url(/barstow/towing/hero.jpg) center/cover no-repeat; }
@@ -86,7 +87,7 @@
 <body>
 
 <header class="topbar">
-  <a class="brand" href="/">Barstow <span>Towing</span></a>
+  <a class="brand" href="/"><img src="/images/logo.png" alt="" width="22" height="28">Barstow <span>Towing</span></a>
   <a class="topcall" href="tel:+17603882591">📞 (760) 388-2591</a>
 </header>
 
