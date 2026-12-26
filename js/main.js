@@ -701,7 +701,7 @@ function documentReadyInit() {
 					r: 7
 				},
 				hover: {
-					fill: '#ffc326',
+					fill: '#ff6b1a',
 					stroke: 'none'
 				}
 			},
